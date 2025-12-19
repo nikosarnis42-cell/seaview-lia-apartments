@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sea View Lia Apartments | Nea Fokaia Halkidiki</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+header {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('your-photo-hero.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 18px;
+}
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.apartments {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    text-align: center;
+}
+.feature {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+}
+.rules, .contact {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 30px;
+}
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #222;
+    color: white;
+}
+.lang {
+    text-align: center;
+    margin-top: 15px;
+}
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sea View Lia Apartments</h1>
+    <p>Nea Fokaia, Halkidiki · Modern & Cozy Sea View Apartments</p>
+</header>
+
+<section>
+<h2>About Us</h2>
+<p>
+Sea View Lia Apartments are located in <strong>Nea Fokaia, Halkidiki</strong>,
+offering beautiful sea views and a peaceful environment.
+Our apartments are ideal for tourists looking for comfort, privacy,
+and relaxation near the sea.
+</p>
+</section>
+
+<section>
+<h2>Our Apartments</h2>
+<div class="apartments">
+
+<div class="card">
+<h3>House 1</h3>
+<p>
+• Up to 4 guests<br>
+• 2 bedrooms with 2 double beds<br>
+• 1 bathroom<br>
+• Fully equipped kitchen<br>
+• Balcony with sea view
+</p>
+</div>
+
+<div class="card">
+<h3>House 2</h3>
+<p>
+• Up to 4 guests<br>
+• 1 bedroom with double bed<br>
+• Living room with 2 sofa beds<br>
+• Extra mattress available<br>
+• Kitchen & private bathroom<br>
+• Balcony with sea view
+</p>
+</div>
+
+<div class="card">
+<h3>House 3</h3>
+<p>
+• Up to 4 guests<br>
+• 1 bedroom with double bed<br>
+• Living room with 2 sofa beds<br>
+• Extra mattress available<br>
+• Kitchen & private bathroom<br>
+• Balcony with sea view
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Main Features</h2>
+<div class="features">
+<div class="feature">🌊 Sea View</div>
+<div class="feature">📶 Free Wi-Fi</div>
+<div class="feature">❄️ Air Conditioning</div>
+<div class="feature">🍳 Fully Equipped Kitchen</div>
+<div class="feature">🚗 Free Parking</div>
+<div class="feature">🚿 Private WC</div>
+<div class="feature">🌅 Private Balcony</div>
+</div>
+</section>
+
+<section>
+<h2>House Rules</h2>
+<div class="rules">
+<p>
+• No smoking inside the house<br>
+• No pets allowed<br>
+• Minimum stay: 2 nights<br>
+• Respect quiet hours
+</p>
+</div>
+</section>
+
+<section>
+<h2>Inquiries & Contact</h2>
+<div class="contact">
+<p>
+For availability and prices, please contact us:<br><br>
+<strong>Email:</strong> your@email.com<br>
+<strong>Phone / WhatsApp:</strong> +30 XXXXXXXX<br><br>
+Languages spoken: English & Greek
+</p>
+</div>
+</section>
+
+<footer>
+<p>© Sea View Lia Apartments – Nea Fokaia Halkidiki</p>
+<div class="lang">
+<p>English | Ελληνικά</p>
+</div>
+</footer>
+
+</body>
+</html>
